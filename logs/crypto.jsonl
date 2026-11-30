@@ -1,0 +1,16 @@
+{"ts": "2026-11-30T16:31:43Z", "level": "INFO", "msg": "sym.new", "label": "default", "key_id": "7daa316ed1841dc0", "bits": 256, "salt": "a844d11c361d45ceb887c68b4b89f612", "created_at": 1796056303, "expires_at": 1798648303, "uses": 0, "max_uses": 100, "status": "active"}
+{"ts": "2026-11-30T16:31:43Z", "level": "INFO", "msg": "sym.enc", "alg": "AES-256-GCM", "bits": 256, "sec": 0.000636}
+{"ts": "2026-11-30T16:31:43Z", "level": "INFO", "msg": "sym.dec", "alg": "AES-256-GCM", "bits": 256, "sec": 0.000706}
+{"ts": "2026-11-30T16:31:43Z", "level": "INFO", "msg": "sym.enc", "alg": "AES-256-CBC+HMAC", "bits": 256, "sec": 0.000831}
+{"ts": "2026-11-30T16:31:43Z", "level": "INFO", "msg": "sym.dec", "alg": "AES-256-CBC+HMAC", "bits": 256, "sec": 0.000876}
+{"ts": "2026-11-30T16:31:44Z", "level": "INFO", "msg": "sym.rotate", "label": "default", "key_id": "92a8e81f4e9122a5", "bits": 256, "salt": "a450aa84c27a77ef21a70946ca5bccd8", "created_at": 1796056304, "expires_at": 1798648304, "uses": 0, "max_uses": 100, "status": "active"}
+{"ts": "2026-11-30T16:32:02Z", "level": "INFO", "msg": "rsa.gen", "bits": 3072, "sec": 0.0613}
+{"ts": "2026-11-30T16:32:02Z", "level": "INFO", "msg": "rsa.enc", "bits": 3072, "sec": 0.000957}
+{"ts": "2026-11-30T16:32:02Z", "level": "INFO", "msg": "rsa.dec", "bits": 3072, "sec": 0.081103}
+{"ts": "2026-11-30T16:32:02Z", "level": "INFO", "msg": "rsa.sign", "bits": 3072, "sec": 0.07949}
+{"ts": "2026-11-30T16:32:02Z", "level": "INFO", "msg": "rsa.verify", "bits": 3072, "valid": true}
+{"ts": "2026-11-30T16:32:18Z", "level": "INFO", "msg": "hybrid.enc", "rsa_bits": 3072, "aes_bits": 256, "sec": 0.001133}
+{"ts": "2026-11-30T16:32:18Z", "level": "INFO", "msg": "hybrid.dec", "rsa_bits": 3072, "aes_bits": 256, "sec": 0.081104}
+{"ts": "2026-11-30T16:32:34Z", "level": "INFO", "msg": "bench.run", "sizes": ["1MB", "10MB"], "rsa_bits": [2048, 3072, 4096]}
+{"ts": "2026-11-30T16:33:18Z", "level": "ERROR", "msg": "integrity.error", "cmd": "sym", "error": "InvalidTag"}
+{"ts": "2026-11-30T16:33:18Z", "level": "ERROR", "msg": "crypto.error", "cmd": "rsa", "error": "Incorrect password, could not decrypt key"}
